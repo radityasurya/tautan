@@ -71,7 +71,7 @@
     "agentation": "^3.0.2",
     "tailwindcss": "^4.1.0",
     "typescript": "^5.8.0",
-    "vite": "^6.3.0"
+    "vite": "^6.4.6"
   },
   "packageManager": "pnpm@11.25.0"
 }
